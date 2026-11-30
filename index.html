@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organização dos seres vivos</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="jogo">
+    <aside class="painel">
+      <h2>Elementos</h2>
+      <div id="inventario"></div>
+    </aside>
+
+    <main id="bancada" aria-label="Bancada de combinação"></main>
+  </div>
+
+  <div id="popup-fim" class="modal-backdrop oculto" role="dialog" aria-modal="true" aria-labelledby="popup-titulo">
+  <div class="modal-card">
+    <h2 id="popup-titulo">Parabéns!</h2>
+    <p>Você chegou ao último nível da organização biológica.</p>
+    <button id="fechar-popup" type="button">Continuar explorando</button>
+  </div>
+</div>
+
+<button id="abrir-livro" class="botao-livro" type="button" aria-label="Acompanhar progresso">
+  📖 <span id="contador-livro">1/12</span>
+</button>
+
+<div id="modal-livro" class="livro-backdrop oculto" role="dialog" aria-modal="true" aria-label="Livrinho de progresso">
+  <div class="livro-janela">
+    <button id="fechar-livro" class="fechar-livro" type="button" aria-label="Fechar livro">✕</button>
+
+    <div class="livro-capa-interna">
+      <section class="pagina esquerda" id="pagina-esquerda"></section>
+      <div class="lombada" aria-hidden="true"></div>
+      <section class="pagina direita" id="pagina-direita"></section>
+    </div>
+
+    <div class="livro-controles">
+      <button id="pagina-anterior" type="button">← Página anterior</button>
+      <span id="indicador-pagina">Nível 1 de 12</span>
+      <button id="proxima-pagina" type="button">Próxima página →</button>
+    </div>
+  </div>
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
